@@ -1,51 +1,18 @@
-# Learning resources
+# V2 documentation register
 
 Prepared by Nisar Muhammad
 
-## Official documentation
+| Month | Official starting points | Companion from Nisar Muhammad |
+|---|---|---|
+| 1 | [Windows 11 official download](https://www.microsoft.com/software-download/windows11), [Hyper-V overview](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview), [Windows networking](https://learn.microsoft.com/en-us/windows-server/networking/) | [Networking in 15 days](https://github.com/nisarnis-prog/Learn-Networking-from-Scratch-in-15-Days) for extra subnet and troubleshooting drills, [Office infrastructure](https://github.com/nisarnis-prog/Build-Your-Own-Office-IT-Infrastructure) before revising the first topology |
+| 2 | [Windows Server 2025 evaluation](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2025), [Windows Server](https://learn.microsoft.com/en-us/windows-server/), [WSUS status and role](https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/get-started/windows-server-update-services-wsus) | [Windows Server in 15 days](https://github.com/nisarnis-prog/Learn-Windows-Server-Administration-in-15-Days) before installing roles, [AD in 15 days](https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days) after promotion to reinforce groups and policy, [IT Administrator Tricks](https://github.com/nisarnis-prog/IT-Administrator-Tricks) for the file-server auditing and Windows Sandbox episodes |
+| 3 | [Ubuntu Server media](https://ubuntu.com/download/server), [Ubuntu Server handbook](https://documentation.ubuntu.com/server/), [Hyper-V checkpoints](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints) | [Office infrastructure](https://github.com/nisarnis-prog/Build-Your-Own-Office-IT-Infrastructure) when integrating the Linux guest |
+| 4 | [Azure fundamentals](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/), [Microsoft Entra licensing](https://learn.microsoft.com/en-us/entra/fundamentals/licensing), [Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/), [Exchange Online](https://learn.microsoft.com/en-us/exchange/exchange-online) | [Microsoft Entra ID in 15 days](https://github.com/nisarnis-prog/Learn-Microsoft-Entra-ID-in-15-Days) before the Conditional Access and hybrid design exercises |
+| 5 | [Intune licensing](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/licenses), [Configuration Manager introduction](https://learn.microsoft.com/en-us/intune/configmgr/core/understand/introduction), [CISA ransomware guide](https://www.cisa.gov/stopransomware/ransomware-guide), [3-2-1-1-0 guidance](https://www.veeam.com/blog/321-backup-rule.html) | [Master SCCM](https://github.com/nisarnis-prog/Master-SCCM-Step-by-Step-Guide) before drawing the site roles and tracing content distribution |
+| 6 | [PowerShell documentation](https://learn.microsoft.com/en-us/powershell/), [Graph Get user](https://learn.microsoft.com/en-us/graph/api/user-get), [Performance Monitor](https://learn.microsoft.com/en-us/troubleshoot/windows-server/support-tools/troubleshoot-issues-performance-monitor) | [PowerShell in 15 days](https://github.com/nisarnis-prog/Learn-PowerShell-for-IT-Administrators-in-15-Days) before expanding inventory reports, [IT support troubleshooting](https://github.com/nisarnis-prog/Learn-IT-Support-Troubleshooting-in-15-Days) for diagnosis practice, [Career guidance](https://github.com/nisarnis-prog/IT-Career-Guidance-Series) before targeting roles, [GitHub guide](https://github.com/nisarnis-prog/GitHub-Step-by-Step-Guide-for-Beginners) before publishing a sanitized portfolio |
 
-- <https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes>
-- <https://documentation.ubuntu.com/server/>
-- <https://github.com/nisarnis-prog/IT-Administrator-Tricks>
-- <https://github.com/nisarnis-prog/IT-Administrator-Tricks/tree/main/Episodes/EP02-File-Server-Auditing>
-- <https://github.com/nisarnis-prog/IT-Administrator-Tricks/tree/main/Episodes/EP08-Windows-Sandbox>
-- <https://github.com/nisarnis-prog/Windows-Server-Centralized-Audit-Monitoring-Guide>
-- <https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/>
-- <https://learn.microsoft.com/en-us/credentials/certifications/m365-endpoint-administrator/>
-- <https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/>
-- <https://learn.microsoft.com/en-us/entra/fundamentals/licensing>
-- <https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview>
-- <https://learn.microsoft.com/en-us/exchange/exchange-online>
-- <https://learn.microsoft.com/en-us/graph/api/user-get>
-- <https://learn.microsoft.com/en-us/intune/configmgr/core/understand/introduction>
-- <https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/licenses>
-- <https://learn.microsoft.com/en-us/powershell/>
-- <https://learn.microsoft.com/en-us/training/>
-- <https://learn.microsoft.com/en-us/training/paths/windows-server-deployment-configuration-administration/>
-- <https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-performance-problems-in-windows>
-- <https://learn.microsoft.com/en-us/windows-server/>
-- <https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview>
-- <https://learn.microsoft.com/en-us/windows-server/networking/>
-- <https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints>
-- <https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview>
-- <https://learningnetwork.cisco.com/s/ccna-exam-topics>
-- <https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/>
-- <https://www.cisa.gov/cross-sector-cybersecurity-performance-goals>
-- <https://www.cisa.gov/stopransomware/ransomware-guide>
-- <https://www.comptia.org/en-us/certifications/security/>
-- <https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2025>
-- <https://www.veeam.com/blog/321-backup-rule.html>
+## Confirmed lifecycle findings
 
-## Related repositories
-
-- [Build-Your-Own-Office-IT-Infrastructure](https://github.com/nisarnis-prog/Build-Your-Own-Office-IT-Infrastructure)
-- [GitHub-Step-by-Step-Guide-for-Beginners](https://github.com/nisarnis-prog/GitHub-Step-by-Step-Guide-for-Beginners)
-- [IT-Administrator-Tricks](https://github.com/nisarnis-prog/IT-Administrator-Tricks)
-- [IT-Career-Guidance-Series](https://github.com/nisarnis-prog/IT-Career-Guidance-Series)
-- [Learn-Active-Directory-in-15-Days](https://github.com/nisarnis-prog/Learn-Active-Directory-in-15-Days)
-- [Learn-IT-Support-Troubleshooting-in-15-Days](https://github.com/nisarnis-prog/Learn-IT-Support-Troubleshooting-in-15-Days)
-- [Learn-Microsoft-Entra-ID-in-15-Days](https://github.com/nisarnis-prog/Learn-Microsoft-Entra-ID-in-15-Days)
-- [Learn-Networking-from-Scratch-in-15-Days](https://github.com/nisarnis-prog/Learn-Networking-from-Scratch-in-15-Days)
-- [Learn-PowerShell-for-IT-Administrators-in-15-Days](https://github.com/nisarnis-prog/Learn-PowerShell-for-IT-Administrators-in-15-Days)
-- [Learn-Windows-Server-Administration-in-15-Days](https://github.com/nisarnis-prog/Learn-Windows-Server-Administration-in-15-Days)
-- [Master-SCCM-Step-by-Step-Guide](https://github.com/nisarnis-prog/Master-SCCM-Step-by-Step-Guide)
+- Microsoft lists WSUS as deprecated with no new feature development. It remains available and supported in Windows Server 2025, where it receives security and quality updates under the applicable product lifecycle. Treat deprecation and removal as different states.
+- Microsoft Learn lists AZ-802 for Windows Server Administrator Associate. The AZ-800 study guide states that exam retired on September 30, 2026. Check the live role and exam page before booking. [AZ-802](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-802/) · [AZ-800 retirement](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-800)
+- Live cloud tasks depend on the test tenant and applicable licensing. Keep offline equivalents available, and do not use an employer tenant for training.

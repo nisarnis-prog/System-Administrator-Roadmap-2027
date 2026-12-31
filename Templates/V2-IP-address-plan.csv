@@ -1,0 +1,5 @@
+﻿Name,Address,Prefix,DNS,Gateway,Switch,Purpose
+DC01,10.77.10.10,24,10.77.10.10,,Private-Lab,AD DS and DNS
+CL01,10.77.10.50,24,10.77.10.10,,Private-Lab,Initial static client
+FS01,10.77.10.20,24,10.77.10.10,,Private-Lab,SMB file server
+LX01,10.77.10.30,24,10.77.10.10,,Private-Lab,Linux services
