@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="System-Administrator-Roadmap-2027.pdf">
+    <img src="Assets/Hero.png" width="100%" alt="System Administrator Roadmap 2027">
+  </a>
+</p>
 <div align="center">
 
 # Become a System Administrator in 2027
@@ -52,7 +57,7 @@ A structured learning path for IT students, beginners, support professionals and
 Explore all 12 posters directly below. Click any poster to open its original high-resolution image.
 
 <p align="center">
-  <a href="Assets/Roadmap-V4/01-Cover.png"><img src="Assets/Roadmap-V4/01-Cover.png" width="680" alt="01 Cover"></a>
+  <a href="Assets/Cover.png"><img src="Assets/Cover.png" width="680" alt="01 Cover"></a>
 </p>
 
 <p align="center">
