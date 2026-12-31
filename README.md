@@ -52,88 +52,52 @@ A structured learning path for IT students, beginners, support professionals and
 Explore all 12 posters directly below. Click any poster to open its original high-resolution image.
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/01-Cover.png">
-    <img src="Assets/Roadmap-V3/01-Cover.png" width="680" alt="01-Cover">
-  </a>
+  <a href="Assets/Roadmap-V4/01-Cover.png"><img src="Assets/Roadmap-V4/01-Cover.png" width="680" alt="01 Cover"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/02-Six-Month-Roadmap.png">
-    <img src="Assets/Roadmap-V3/02-Six-Month-Roadmap.png" width="680" alt="02-Six-Month-Roadmap">
-  </a>
+  <a href="Assets/Roadmap-V4/02-IT-Networking-Fundamentals.png"><img src="Assets/Roadmap-V4/02-IT-Networking-Fundamentals.png" width="680" alt="02 IT Networking Fundamentals"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/03-IT-Foundation.png">
-    <img src="Assets/Roadmap-V3/03-IT-Foundation.png" width="680" alt="03-IT-Foundation">
-  </a>
+  <a href="Assets/Roadmap-V4/03-Windows-Server-AD.png"><img src="Assets/Roadmap-V4/03-Windows-Server-AD.png" width="680" alt="03 Windows Server AD"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/04-Windows-Domain.png">
-    <img src="Assets/Roadmap-V3/04-Windows-Domain.png" width="680" alt="04-Windows-Domain">
-  </a>
+  <a href="Assets/Roadmap-V4/04-Linux-Administration.png"><img src="Assets/Roadmap-V4/04-Linux-Administration.png" width="680" alt="04 Linux Administration"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/05-Linux-Virtualization-Storage.png">
-    <img src="Assets/Roadmap-V3/05-Linux-Virtualization-Storage.png" width="680" alt="05-Linux-Virtualization-Storage">
-  </a>
+  <a href="Assets/Roadmap-V4/05-Virtualization-Storage.png"><img src="Assets/Roadmap-V4/05-Virtualization-Storage.png" width="680" alt="05 Virtualization Storage"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/06-Cloud-Hybrid-IT.png">
-    <img src="Assets/Roadmap-V3/06-Cloud-Hybrid-IT.png" width="680" alt="06-Cloud-Hybrid-IT">
-  </a>
+  <a href="Assets/Roadmap-V4/06-Cloud-Hybrid-IT.png"><img src="Assets/Roadmap-V4/06-Cloud-Hybrid-IT.png" width="680" alt="06 Cloud Hybrid IT"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/07-Endpoint-Management.png">
-    <img src="Assets/Roadmap-V3/07-Endpoint-Management.png" width="680" alt="07-Endpoint-Management">
-  </a>
+  <a href="Assets/Roadmap-V4/07-Endpoint-Management.png"><img src="Assets/Roadmap-V4/07-Endpoint-Management.png" width="680" alt="07 Endpoint Management"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/08-Infrastructure-Security.png">
-    <img src="Assets/Roadmap-V3/08-Infrastructure-Security.png" width="680" alt="08-Infrastructure-Security">
-  </a>
+  <a href="Assets/Roadmap-V4/08-Networking-Infrastructure-Security.png"><img src="Assets/Roadmap-V4/08-Networking-Infrastructure-Security.png" width="680" alt="08 Networking Infrastructure Security"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/09-Backup-Recovery-Automation.png">
-    <img src="Assets/Roadmap-V3/09-Backup-Recovery-Automation.png" width="680" alt="09-Backup-Recovery-Automation">
-  </a>
+  <a href="Assets/Roadmap-V4/09-Backup-Disaster-Recovery.png"><img src="Assets/Roadmap-V4/09-Backup-Disaster-Recovery.png" width="680" alt="09 Backup Disaster Recovery"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/10-IT-Operations.png">
-    <img src="Assets/Roadmap-V3/10-IT-Operations.png" width="680" alt="10-IT-Operations">
-  </a>
+  <a href="Assets/Roadmap-V4/10-PowerShell-Automation-IT-Operations.png"><img src="Assets/Roadmap-V4/10-PowerShell-Automation-IT-Operations.png" width="680" alt="10 PowerShell Automation IT Operations"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/11-Career-Preparation.png">
-    <img src="Assets/Roadmap-V3/11-Career-Preparation.png" width="680" alt="11-Career-Preparation">
-  </a>
+  <a href="Assets/Roadmap-V4/11-Build-Your-IT-Career.png"><img src="Assets/Roadmap-V4/11-Build-Your-IT-Career.png" width="680" alt="11 Build Your IT Career"></a>
 </p>
-
 
 <p align="center">
-  <a href="Assets/Roadmap-V3/12-CTA.png">
-    <img src="Assets/Roadmap-V3/12-CTA.png" width="680" alt="12-CTA">
-  </a>
+  <a href="Assets/Roadmap-V4/12-CTA.png"><img src="Assets/Roadmap-V4/12-CTA.png" width="680" alt="12 CTA"></a>
 </p>
-
 
 ---
 
